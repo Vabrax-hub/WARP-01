@@ -13,7 +13,7 @@ echo "ERROR: Project file not found: $PROJECT_PATH"
 exit 1
 fi
 
-if [[ ! -s "README.md ]]; then
+if [[ ! -s "README.md" ]]; then
 echo "ERROR: README.md is missing or empty."
 exit 1
 fi
