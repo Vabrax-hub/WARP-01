@@ -11,7 +11,7 @@ on:
       - main
 env:
   DOTNET_VERSION: 10.0.x
-  PROJECT_PATH: ./src/projek1.csproj
+  PROJECT_PATH: ./projek1.csproj
 
 jobs:
   build:
